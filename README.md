@@ -21,4 +21,4 @@ Atividade de criação e manipulação de um banco de dados de uma pizzaria, uti
 
 ### MER Lógico
 
-![MER DER Lógico](./MER_DER_logico.png)
+![MER DER Lógico](./MER-DER-NOVO.png)
